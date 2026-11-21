@@ -9,17 +9,16 @@
         <form method="POST" action="{{ route('login.store') }}" class="flex flex-col gap-6">
             @csrf
 
-            <!-- Email Address -->
             <flux:input
-                name="email"
-                :label="__('Email address')"
-                :value="old('email')"
-                type="email"
-                required
+                name="login"
+                :label="__('login')"
+                :value="old('login')"
+                type="text"
                 autofocus
-                autocomplete="email"
-                placeholder="email@example.com"
+                required
+                autocomplete="username"
             />
+            
 
             <!-- Password -->
             <div class="relative">
@@ -29,7 +28,6 @@
                     type="password"
                     required
                     autocomplete="current-password"
-                    :placeholder="__('Password')"
                     viewable
                 />
 

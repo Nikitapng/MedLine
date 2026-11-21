@@ -7,6 +7,7 @@ use App\Concerns\ProfileValidationRules;
 use App\Models\User;
 use Illuminate\Support\Facades\Validator;
 use Laravel\Fortify\Contracts\CreatesNewUsers;
+use Livewire\Attributes\Rule;
 
 class CreateNewUser implements CreatesNewUsers
 {
@@ -21,11 +22,16 @@ class CreateNewUser implements CreatesNewUsers
     {
         Validator::make($input, [
             ...$this->profileRules(),
+            'login' => ['required', 'string', 'alpha_dash:ascii', 'max:255'],
             'password' => $this->passwordRules(),
         ])->validate();
 
         return User::create([
-            'name' => $input['name'],
+            'firstname' => $input['firstname'],
+            'middlename' => $input['middlename'],
+            'lastname' => $input['lastname'],
+            'tel' => $input['tel'],
+            'login' => $input['login'],
             'email' => $input['email'],
             'password' => $input['password'],
         ]);

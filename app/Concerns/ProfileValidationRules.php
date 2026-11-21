@@ -17,7 +17,10 @@ trait ProfileValidationRules
     protected function profileRules(?int $userId = null): array
     {
         return [
-            'name' => $this->nameRules(),
+            'firstname' => $this->nameRules(),
+            'middlename' => $this->nameRules(),
+            'lastname' => $this->nameRules(),
+            'tel' => ['required', 'string', 'regex:/^\+?[0-9\s\-()]{10,20}$/'],
             'email' => $this->emailRules($userId),
         ];
     }
