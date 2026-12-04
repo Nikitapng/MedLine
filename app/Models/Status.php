@@ -11,7 +11,7 @@ class Status extends Model
 {
     public const NEW = 'новая';
 
-    public const TITLES = ['новая', 'подтверждено', 'прием состоялся','отменена'];
+    public const TITLES = ['новая', 'подтверждена', 'приём состоялся', 'отменена'];
 
     public function order() : HasMany {
         return $this->hasMany(Order::class);

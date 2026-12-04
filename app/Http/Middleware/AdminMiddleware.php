@@ -15,7 +15,7 @@ class AdminMiddleware
      */
     public function handle(Request $request, Closure $next): Response
     {
-        abort_if(!$request->user()?->isAdmin(), 403, 'незя');
+        abort_if(!$request->user()?->isAdmin(), 403, 'Доступ запрещён');
 
         return $next($request);
     }

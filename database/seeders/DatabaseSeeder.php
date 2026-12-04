@@ -29,11 +29,11 @@ class DatabaseSeeder extends Seeder
         ]);
 
         Status::create([
-            'title' => 'подтверждено'
+            'title' => 'подтверждена'
         ]);
 
         Status::create([
-            'title' => 'прием состоялся'
+            'title' => 'приём состоялся'
         ]);
 
         Status::create([

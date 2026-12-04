@@ -22,7 +22,6 @@
                 :value="old('middlename')"
                 type="text"
                 required
-                autofocus
                 autocomplete="given-name"
             />
             <flux:input
@@ -30,7 +29,6 @@
                 :label="__('Отчество')"
                 :value="old('lastname')"
                 type="text"
-                autofocus
                 autocomplete="additional-name"
             />
             <flux:input
@@ -38,7 +36,6 @@
                 :label="__('Телефон')"
                 :value="old('tel')"
                 type="tel"
-                autofocus
                 required
                 autocomplete="tel"
             />
@@ -48,7 +45,6 @@
                 :label="__('Логин')"
                 :value="old('login')"
                 type="text"
-                autofocus
                 required
                 autocomplete="username"
             />
@@ -88,7 +84,7 @@
 
             <div class="flex items-center justify-end">
                 <flux:button type="submit" variant="primary" class="w-full" data-test="register-user-button">
-                    {{ __('Создать аккаунт') }}
+                    {{ __('Зарегистрироваться') }}
                 </flux:button>
             </div>
         </form>
